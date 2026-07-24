@@ -1,0 +1,66 @@
+import type { MonitoringTemplate } from "@/features/engineering-monitoring/types/monitoring.types";
+import { DEFAULT_ALERT_THRESHOLDS } from "@/features/engineering-monitoring/constants/monitoring-config";
+
+/** 6 seed monitoring templates — one per queue bucket profile. */
+export const SEED_MONITORING_TEMPLATES: MonitoringTemplate[] = [
+  {
+    id: "mon-001",
+    code: "MON-IMMEDIATE",
+    title: "Immediate Queue Monitoring",
+    description: "Monitoring profile for immediate-priority executions.",
+    applicableQueueBuckets: ["IMMEDIATE"],
+    slaTargetHours: 1,
+    alertThresholds: { ...DEFAULT_ALERT_THRESHOLDS, delayHours: 0.5 },
+    tags: ["immediate", "critical"],
+  },
+  {
+    id: "mon-002",
+    code: "MON-TODAY",
+    title: "Today Queue Monitoring",
+    description: "Monitoring profile for same-day executions.",
+    applicableQueueBuckets: ["TODAY"],
+    slaTargetHours: 8,
+    alertThresholds: DEFAULT_ALERT_THRESHOLDS,
+    tags: ["today", "daily"],
+  },
+  {
+    id: "mon-003",
+    code: "MON-SHIFT",
+    title: "Shift Queue Monitoring",
+    description: "Monitoring profile for shift-window executions.",
+    applicableQueueBuckets: ["SHIFT"],
+    slaTargetHours: 12,
+    alertThresholds: DEFAULT_ALERT_THRESHOLDS,
+    tags: ["shift"],
+  },
+  {
+    id: "mon-004",
+    code: "MON-PLANNED",
+    title: "Planned Queue Monitoring",
+    description: "Monitoring profile for planned maintenance executions.",
+    applicableQueueBuckets: ["PLANNED"],
+    slaTargetHours: 72,
+    alertThresholds: { ...DEFAULT_ALERT_THRESHOLDS, delayHours: 24 },
+    tags: ["planned", "maintenance"],
+  },
+  {
+    id: "mon-005",
+    code: "MON-SHUTDOWN",
+    title: "Shutdown Queue Monitoring",
+    description: "Monitoring profile for outage/shutdown executions.",
+    applicableQueueBuckets: ["SHUTDOWN"],
+    slaTargetHours: 168,
+    alertThresholds: { ...DEFAULT_ALERT_THRESHOLDS, delayHours: 48 },
+    tags: ["shutdown", "outage"],
+  },
+  {
+    id: "mon-006",
+    code: "MON-DEFERRED",
+    title: "Deferred Queue Monitoring",
+    description: "Monitoring profile for deferred/low-priority executions.",
+    applicableQueueBuckets: ["DEFERRED"],
+    slaTargetHours: 336,
+    alertThresholds: { ...DEFAULT_ALERT_THRESHOLDS, delayHours: 72 },
+    tags: ["deferred", "low-priority"],
+  },
+];

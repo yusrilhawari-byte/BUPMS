@@ -1,0 +1,7 @@
+Formula_ID,Required_Inputs,Optional_Inputs,Estimated_Inputs,Unavailable_Inputs,Fallback_Strategy
+"FMT-BLR-001","steamFlowRate;steamEnthalpy;feedwaterEnthalpy;fuelConsumptionRate;fuelCalorificValue","ambientTemperature;humidity","","","Use design enthalpy if IF97 unavailable"
+"FMT-GAS-001","currentTotalizer;previousTotalizer","intervalHours","","","Reject negative delta; flag rollover"
+"FMT-GAS-004","volume;actualPressureKPa;actualTemperatureC","actualCompressibility;Z_factor","","","Use config defaults from GasMeasurementConfig"
+"FMT-WTR-001","boilerWaterConductivity;feedwaterConductivity","","","","Laboratory validation if conductivity suspect"
+"FMT-ENR-002","currentTotalizer;previousTotalizer","intervalHours","steamProduction","","Previous totalizer from last observation"
+"FMT-CAP-001","steamFlow;fuelFlow;steamEnthalpy;feedwaterEnthalpy;fuelHhv","stackTemperature;o2","","","Capability wrapper of FMT-BLR-001"

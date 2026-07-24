@@ -1,0 +1,18 @@
+export type {
+  ReinjectionCategory,
+  ReinjectionActionType,
+  KnowledgeLifecycleStage,
+  KnowledgeTrend,
+  PromotedKnowledge,
+  RetiredKnowledge,
+  ConfidenceUpdate,
+  RecommendationUpdate,
+  PredictionUpdate,
+  DecisionUpdate,
+  KnowledgeVersion,
+  EvolutionHistoryEntry,
+  ReinjectionAction,
+  KnowledgeReinjectionReport,
+  ReinjectionSnapshot,
+  ReinjectionTemplate,
+} from "@/features/engineering-knowledge-reinjection/types/reinjection.types";

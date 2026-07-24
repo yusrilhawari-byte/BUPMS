@@ -1,0 +1,66 @@
+/**
+ * Supported engineering asset types.
+ * Generic across utility systems — no boiler-specific logic.
+ */
+
+export const ASSET_TYPES = [
+  "boiler",
+  "feedwater-pump",
+  "condensate-pump",
+  "softener",
+  "deaerator",
+  "economizer",
+  "air-preheater",
+  "steam-header",
+  "feedwater-header",
+  "gas-regulator",
+  "burner",
+  "blowdown-tank",
+  "condensate-tank",
+  "flash-tank",
+  "make-up-tank",
+  "valve",
+  "flow-meter",
+  "pressure-transmitter",
+  "temperature-transmitter",
+  "level-transmitter",
+  "water-meter",
+  "gas-meter",
+  "cooling-tower",
+  "compressor",
+  "heat-exchanger",
+  "process",
+  "future-asset",
+] as const;
+
+export type AssetType = (typeof ASSET_TYPES)[number];
+
+export const ASSET_TYPE_LABELS: Record<AssetType, string> = {
+  boiler: "Boiler",
+  "feedwater-pump": "Feedwater Pump",
+  "condensate-pump": "Condensate Pump",
+  softener: "Softener",
+  deaerator: "Deaerator",
+  economizer: "Economizer",
+  "air-preheater": "Air Preheater",
+  "steam-header": "Steam Header",
+  "feedwater-header": "Feedwater Header",
+  "gas-regulator": "Gas Regulator",
+  burner: "Burner",
+  "blowdown-tank": "Blowdown Tank",
+  "condensate-tank": "Condensate Tank",
+  "flash-tank": "Flash Tank",
+  "make-up-tank": "Make-Up Tank",
+  valve: "Valve",
+  "flow-meter": "Flow Meter",
+  "pressure-transmitter": "Pressure Transmitter",
+  "temperature-transmitter": "Temperature Transmitter",
+  "level-transmitter": "Level Transmitter",
+  "water-meter": "Water Meter",
+  "gas-meter": "Gas Meter",
+  "cooling-tower": "Cooling Tower",
+  compressor: "Compressor",
+  "heat-exchanger": "Heat Exchanger",
+  process: "Process",
+  "future-asset": "Future Asset",
+};

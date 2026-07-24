@@ -1,0 +1,7 @@
+Formula_ID,Upstream_Formulas,Downstream_Formulas,Upstream_Instruments
+"FMT-GAS-001","","FMT-ENR-002;FMT-GAS-002;FMT-GAS-007","GAS.METER.TOTALIZER.VB"
+"FMT-GAS-002","FMT-GAS-001","FMT-ENR-003;FMT-EVR-004","IntervalHours"
+"FMT-GAS-007","FMT-GAS-001","FMT-BLR-001;FMT-ENR-005","HHV config"
+"FMT-BLR-001","FMT-GAS-007;FMT-EVR-006","FMT-HLT-001;FMT-CAP-001","Steam enthalpy"
+"FMT-WTR-001","","FMT-DSC-WTR-004;FMT-WTR-002","Conductivity measurements"
+"FMT-HLT-001","FMT-DSC-SCR-001;FMT-DSC-SCR-002;FMT-DSC-SCR-003;FMT-DSC-SCR-004","Executive Dashboard","Discipline scores"

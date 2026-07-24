@@ -1,0 +1,18 @@
+export type {
+  OptimizationCategory,
+  OptimizationStrategyType,
+  OptimizationPriorityLevel,
+  OptimizationTemplate,
+  OptimizedRecommendation,
+  OptimizedPrediction,
+  OptimizedDecision,
+  OptimizedPriority,
+  OptimizedWeight,
+  OptimizedConfidence,
+  ResourceOptimization,
+  RiskOptimization,
+  OptimizationStrategy,
+  OptimizationMetrics,
+  OptimizationSnapshot,
+  EngineeringOptimizationReport,
+} from "@/features/engineering-ai-optimization/types/optimization.types";

@@ -1,0 +1,13 @@
+VI_ID,Code,Name,Formula,Confidence,Accuracy,Limitations,Validation,Engineering_Use,Knowledge_ID,Unit
+"VI-001","VIR.DRAFT.PRESS","Virtual Draft Pressure","Draft = f(FD fan amp)","Low","±15%","Fan amp correlation","RC1 estimate","Combustion tuning","KN-VIR-001","Draft"
+"VI-002","VIR.ECON.DELTA.T","Virtual Economizer ΔT","ΔT = T_in - T_out inferred","Low","±10%","Missing outlet sensor","Heat balance","Economizer health","KN-VIR-002","°C"
+"VI-003","FWP.VIBRATION.INDEX","Manual Vibration Index","Operator 0-100 score","Medium","Qualitative","Manual inspection","Patrol checklist","Pump health","KN-VIR-003","index"
+"VI-004","VIR.STACK.LOSS.PCT","Estimated Stack Heat Loss","f(stack temp, flue flow)","Medium","±8%","Stack temp primary","FMT-EVR-009","Efficiency","KN-VIR-004","%"
+"VI-005","VIR.EXCESS.AIR","Estimated Excess Air","f(O2 content)","Medium","±5%","O2 analyzer","FMT-EVR-008","Combustion","KN-VIR-005","%"
+"VI-006","VIR.FURNACE.PRESS","Estimated Furnace Pressure","Indirect from draft","Low","±20%","No transmitter","Design estimate","Safety margin","—","Pa"
+"VI-007","VIR.FOULING.INDEX","Estimated Fouling Index","Stack trend + efficiency delta","Medium","±10%","Trend analysis","Performance engine","Cleaning schedule","KN-KB-BLR-001","index"
+"VI-008","VIR.BOILER.HEALTH","Estimated Boiler Health","Discipline score composite","Medium","±5%","FMT-HLT-001","Health engine","Dashboard","KN-HLT-001","0-100"
+"VI-009","VIR.FW.HEALTH","Estimated Feedwater Health","FW discipline score","Medium","±5%","Discipline runner","Health engine","Dashboard","—","0-100"
+"VI-010","VIR.WATER.RISK","Estimated Water Risk","CoC + hardness + conductivity","Medium","±8%","Water variables","Rule engine","Action center","KN-WTR-001","index"
+"VI-011","WATER.MAINLINE.FLOW","Main Water Meter (Virtual)","Makeup + regeneration estimate","Low","±12%","No dedicated meter","Water balance","Mainline philosophy","KN-PE-002","m3/h"
+"VI-012","VIR.FLASH.RECOVERY","Flash Recovery Estimate","Condensate flash model","Low","±15%","No flash meter","Engineering model","Steam recovery","—","t/h"

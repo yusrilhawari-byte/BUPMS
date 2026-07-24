@@ -1,0 +1,11 @@
+FP_ID,Initiating_Failure,Step_2,Step_3,Step_4,Step_5,Step_6,Final_Impact,Knowledge_ID
+"FP-001","Softener Failure","Feedwater Quality","Scaling","Heat Transfer","Stack Temperature","Fuel Consumption","Executive KPI","KN-FM-Softener Failure"
+"FP-002","Gas Regulator Fault","Fuel Pressure","Combustion Instability","Steam Output","Load Shortfall","Business Cost","Executive KPI","KN-FM-Gas Leak"
+"FP-003","Economizer Fouling","Heat Recovery Loss","Stack Temp Rise","Fuel Increase","Efficiency Loss","Business Cost","Executive KPI","KN-FM-Economizer Fouling"
+"FP-004","Burner Hunting","Combustion Loss","O2 Deviation","Fuel Waste","Emissions","Business Cost","Executive KPI","KN-FM-Burner Hunting"
+"FP-005","Feed Pump Cavitation","Feedwater Instability","Drum Level Risk","Safety Trip","Production Loss","Business Cost","Executive KPI","KN-FM-Pump Cavitation"
+"FP-006","Steam Trap Failure","Condensate Loss","FW Temp Drop","Fuel Increase","Efficiency Loss","Business Cost","Executive KPI","KN-FM-Trap Failure"
+"FP-007","Totalizer Rollover","False Gas Usage","SFC Error","Wrong KPI","Wrong Decision","Business Cost","Executive KPI","KN-FM-Totalizer Rollover"
+"FP-008","O2 Analyzer Drift","Wrong Excess Air","Tuning Error","Fuel Waste","Emissions","Business Cost","Executive KPI","KN-FM-O2 Drift"
+"FP-009","Tube Scaling","Heat Transfer","Efficiency Loss","Fuel Increase","Stack Rise","Business Cost","Executive KPI","KN-FM-Tube Scaling"
+"FP-010","Low Water","Safety Trip","Boiler Offline","Steam Loss","Production Loss","Business Cost","Executive KPI","KN-FM-Low Water"
